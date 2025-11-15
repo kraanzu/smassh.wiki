@@ -1,1 +1,1 @@
-Welcome to the termtyper wiki!
+Welcome to the smassh's wiki!
